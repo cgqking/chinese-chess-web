@@ -1,0 +1,23 @@
+:root {
+  color: #1c1917;
+  background:
+    radial-gradient(ellipse at top, #f5e6c8 0%, transparent 55%),
+    linear-gradient(160deg, #e8d5b5 0%, #c4a574 45%, #8b6914 100%);
+  font-family: 'Songti SC', 'Noto Serif SC', 'STSong', serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
